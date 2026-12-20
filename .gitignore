@@ -1,0 +1,10 @@
+*.csv
+__pycache__/
+*.pyc
+derby.log
+metastore_db/
+spark-warehouse/
+target/
+.idea/
+.vscode/
+实验4.pdf
